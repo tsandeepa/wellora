@@ -365,8 +365,8 @@
     }
 
     .final {
-      background: #5bb8ad;
-      color: #3e706c;
+      background: #225c5f;
+      color: #eaf6f5;
       text-align: center;
       border-radius: 1.6rem;
       padding: 3.5rem 1.5rem
@@ -493,12 +493,59 @@
 
     @media(max-width:820px) {
       .top {
-        background-position: 70% center
+        background: linear-gradient(220deg, rgba(4, 38, 42, .94) 0%, rgba(4, 38, 42, .72) 48%, rgba(4, 38, 42, .12) 100%),
+          url(hero.jpeg) right center / cover no-repeat,
+          linear-gradient(135deg, #06353a, #0b6b69 60%, #2c8f7f);
+        background-position: 0 0, 85% center, 0 0;
       }
 
       .top nav a.btn {
         display: inline-block
       }
+    }
+
+    .stores {
+      display: flex;
+      gap: .9rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 1.4rem
+    }
+
+    .store {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      background: #000;
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid #6b8d8a;
+      border-radius: .8rem;
+      padding: .6rem 1.5rem;
+      min-width: 11.5rem;
+      line-height: 1.2
+    }
+
+    .store small {
+      font-size: .72rem;
+      opacity: .85
+    }
+
+    .store b {
+      font: 600 1.25rem var(--head)
+    }
+
+    .store:hover {
+      border-color: #fff
+    }
+
+    .final .contact {
+      margin: 0;
+      font-size: .95rem
+    }
+
+    .final .contact a {
+      color: #fff
     }
   </style>
 </head>
@@ -615,8 +662,14 @@
     <div class="wrap">
       <div class="final">
         <h2>Care for the people you love, closer to home</h2>
-        <p>Wellora is coming soon. Get in touch and we will let you know when it is ready to download.</p>
-        <a class="btn" href="mailto:hello@wellora.com.lk">hello@wellora.com.lk</a>
+        <p>Download Wellora and book doctors, caregivers and home services in a few taps.</p>
+        <div class="stores">
+          <a class="store" href="#" aria-label="Get Wellora on Google Play"><small>Get it on</small><b>Google
+              Play</b></a>
+          <a class="store" href="#" aria-label="Download Wellora on the App Store"><small>Download on the</small><b>App
+              Store</b></a>
+        </div>
+        <p class="contact">Questions? <a href="mailto:hello@wellora.com.lk">hello@wellora.com.lk</a></p>
       </div>
       <footer><span>&copy; 2026 Wellora. All rights reserved.</span><span>Sri Lanka</span></footer>
     </div>
