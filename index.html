@@ -514,16 +514,29 @@
 
     .store {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+      align-items: center;
+      gap: .8rem;
       background: #000;
       color: #fff;
       text-decoration: none;
       border: 1px solid #6b8d8a;
       border-radius: .8rem;
-      padding: .6rem 1.5rem;
-      min-width: 11.5rem;
-      line-height: 1.2
+      padding: .6rem 1.4rem;
+      min-width: 12.5rem;
+      line-height: 1.2;
+      text-align: left
+    }
+
+    .store img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+      flex: none
+    }
+
+    .store span {
+      display: flex;
+      flex-direction: column
     }
 
     .store small {
@@ -537,6 +550,11 @@
 
     .store:hover {
       border-color: #fff
+    }
+
+    .store:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px
     }
 
     .final .contact {
@@ -672,14 +690,26 @@
         <h2>Care for the people you love, closer to home</h2>
         <p>Download Wellora and book doctors, caregivers and home services in a few taps.</p>
         <div class="stores">
-          <a class="store" href="#" aria-label="Get Wellora on Google Play"><small>Get it on</small><b>Google
-              Play</b></a>
-          <a class="store" href="#" aria-label="Download Wellora on the App Store"><small>Download on the</small><b>App
-              Store</b></a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.wellora.mobile" target="_blank"
+            rel="noopener">
+            <img src="google-play.png" alt="" width="32" height="32">
+            <span><small>Get it on</small><b>Google Play</b></span>
+          </a>
+          <a class="store" href="https://apps.apple.com/lk/app/my-wellora/id6831464287" target="_blank" rel="noopener">
+            <img src="app-store.png" alt="" width="32" height="32">
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
         </div>
         <p class="contact">Questions? <a href="mailto:hello@wellora.com.lk">hello@wellora.com.lk</a></p>
       </div>
-      <footer><span>&copy; 2026 Wellora. All rights reserved.</span><span>Sri Lanka</span></footer>
+      <footer>
+        <span>&copy; 2026 Wellora. All rights reserved.</span>
+        <span>
+          <a href="privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a> ·
+          <a href="client-agreement.pdf" target="_blank" rel="noopener">Client Agreement</a> ·
+          <a href="provider-agreement.pdf" target="_blank" rel="noopener">Provider Agreement</a>
+        </span>
+      </footer>
     </div>
   </section>
 </body>
