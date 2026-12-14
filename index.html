@@ -715,6 +715,24 @@
       </footer>
     </div>
   </section>
+
+  <script>
+    // In-page links scroll smoothly without adding #hash to the URL
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest('a[href^="#"]');
+      if (!link) return;
+      var id = link.getAttribute('href').slice(1);
+      var target = id ? document.getElementById(id) : null;
+      if (!target) return;
+      e.preventDefault();
+      if (id === 'top') {
+        window.scrollTo({ top: 0 });
+      } else {
+        target.scrollIntoView();
+      }
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    });
+  </script>
 </body>
 
 </html>
